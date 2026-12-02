@@ -14,7 +14,7 @@ N_TESTS=100         # p-values per setting
 WORKERS_FIXED=16    # workers of the p sweep
 
 # 1. number of workers (n_T = 50, p = 500); one worker (no parallelism) is timed as well
-python experiments/timing_experiment.py --nts 50 --ps 500 --workers 4 8 16 \
+python experiments/timing_experiment.py --nts 50 --ps 500 --workers 4 16 \
     --n_tests $N_TESTS --out $OUT/timing_workers.csv
 
 # 2. number of features p (n_T = 50), z-segments and per-fit only
